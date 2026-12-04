@@ -1,6 +1,5 @@
 {
-  "revision": 2,
-  "forceCards": false,
-  "cards": [],
-  "splashImageURL": "https://raw.githubusercontent.com/lxb-blog/TXApp-Release/main/splash.jpg"
+  "version": "3.38",
+  "notes": "全新启动屏：深夜蓝极光风格 + 版本号角标 + 弹性入场动画",
+  "manifest": "https://raw.githubusercontent.com/lxb-blog/TXApp-Release/main/manifest.plist"
 }
