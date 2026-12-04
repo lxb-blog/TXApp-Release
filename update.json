@@ -1,5 +1,5 @@
 {
-  "version": "3.35",
-  "notes": "首个支持 OTA 更新 + 配置补丁的版本",
-  "manifest": "https://cdn.jsdelivr.net/gh/lxb-blog/TXApp-Release@main/release/manifest.plist"
+  "version": "3.38",
+  "notes": "全新启动屏：深夜蓝极光风格 + 版本号角标 + 弹性入场动画",
+  "manifest": "https://raw.githubusercontent.com/lxb-blog/TXApp-Release/main/manifest.plist"
 }
