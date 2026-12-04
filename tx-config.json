@@ -1,5 +1,6 @@
 {
-  "revision": 1,
+  "revision": 2,
   "forceCards": false,
-  "cards": []
+  "cards": [],
+  "splashImageURL": "https://raw.githubusercontent.com/lxb-blog/TXApp-Release/main/splash.jpg"
 }
